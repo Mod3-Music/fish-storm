@@ -19,6 +19,11 @@ config/icon="res://icon.svg"
 
 SceneManager="*res://scripts/managers/scene_manager.gd"
 Game="*res://scripts/game.gd"
+FmodManager="*res://addons/fmod/FmodManager.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/fmod/plugin.cfg")
 
 [input]
 
